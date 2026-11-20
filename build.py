@@ -188,7 +188,7 @@ def layout(path, title, description, body, schema=None, active="", chat_topic=""
         "@id": SITE["domain"] + "/#organization",
         "name": f"{SITE['name']} - {SITE['company']}",
         "legalName": SITE["company"],
-        "alternateName": [SITE["name"], SITE["group_company"]],
+        "alternateName": [SITE["name"], SITE["company"]],
         "additionalType": [
             "https://schema.org/WholesaleStore",
             "https://www.productontology.org/id/Lubricant",
@@ -229,7 +229,7 @@ def layout(path, title, description, body, schema=None, active="", chat_topic=""
         "@id": SITE["domain"] + "/#wholesalestore",
         "name": f"{SITE['name']} | {SITE['company']}",
         "legalName": SITE["company"],
-        "alternateName": SITE["group_company"],
+        "alternateName": SITE["name"],
         "additionalType": [
             "https://www.productontology.org/id/Lubricant",
             "https://www.productontology.org/id/Industrial_lubricant",
@@ -316,7 +316,7 @@ def layout(path, title, description, body, schema=None, active="", chat_topic=""
     <div>
       <div class="logo logo-footer">{logo_html("f")}</div>
       <p>Şantiye, hafriyat, maden, fabrika ve ağır vasıta filoları için varil, IBC tank ve teneke bazında toptan endüstriyel madeni yağ, hidrolik yağ, dişli yağı ve filtre tedariki. Ankara Ostim OSB merkez depomuzdan Türkiye'nin 81 iline sevkiyat.</p>
-      <p><b>{SITE['company']}</b><br><small style="color:#8b96a5">Grup Şirketimiz: {SITE['group_company']}</small></p>
+      <p><b>{SITE['company']}</b></p>
     </div>
     <div>
       <h4>Ürün Grupları &amp; Rehber</h4>
@@ -340,7 +340,7 @@ def layout(path, title, description, body, schema=None, active="", chat_topic=""
       <a href="{SITE['maps']}" target="_blank" rel="noopener">Yol tarifi al →</a>
     </div>
   </div>
-  <div class="wrap footer-bottom">© {date.today().year} {SITE['name']} · <b>{SITE['company']}</b> (Grup Şirketimiz: {SITE['group_company']}) · {SITE['address']} · Tel: {SITE['phone']} · Tüm hakları saklıdır. Sitemiz B2B toptan endüstriyel tedarik platformudur; haber veya dergi sitesi değildir.</div>
+  <div class="wrap footer-bottom">© {date.today().year} {SITE['name']} · <b>{SITE['company']}</b> · {SITE['address']} · Tel: {SITE['phone']} · Tüm hakları saklıdır. Sitemiz B2B toptan endüstriyel tedarik platformudur; haber veya dergi sitesi değildir.</div>
 </footer>
 {chat_widget()}
 <div class="toast" data-toast role="status" aria-live="polite"></div>
@@ -488,7 +488,7 @@ def build_home():
         ("Minimum toptan sipariş miktarı ve kurumsal faturalandırma koşulları nelerdir?",
          "Satışlarımız B2B toptan odaklı olup 16Kg/20L teneke-bidon kolilerinden 208L sac varil ve 1000L IBC tank bazına kadar ölçeklenir. Tüm sevkiyatlarımız Petromia Madeni Yağ A.Ş. güvencesiyle resmi ticari faturalı olarak gerçekleştirilir."),
         ("madeniyagdunyasi.com.tr bir dergi sitesi mi yoksa doğrudan toptan satış merkezi midir?",
-         "madeniyagdunyasi.com.tr herhangi bir sektörel dergi veya haber sitesi (madeniyagdunyasi.com) değildir; Petromia Madeni Yağ A.Ş. ve grup şirketimiz Ankara Grup Madeni Yağ Otomotiv İnşaat Sanayi ve Ticaret Limited Şirketi'nin resmi B2B endüstriyel toptan satış ve 81 ile şantiye sevkiyat platformudur."),
+         "madeniyagdunyasi.com.tr herhangi bir sektörel dergi veya haber sitesi (madeniyagdunyasi.com) değildir; Petromia Madeni Yağ A.Ş.'nin resmi B2B endüstriyel toptan satış ve 81 ile şantiye sevkiyat platformudur."),
         ("İş makinesi filtre ve yedek parçalarını madeni yağ siparişiyle aynı sevkiyatta gönderiyor musunuz?",
          "Evet. Makine marka-modeli veya parça numarası ile talep ettiğiniz iş makinesi filtre setlerini ve aşınma parçalarını, varil/IBC madeni yağ siparişinizle tek palet ve tek ambar/nakliye sevkiyatında birleştirerek şantiyenize ulaştırıyoruz."),
     ])
@@ -900,7 +900,7 @@ def build_contact():
 <section class="section wrap two-col">
   <div class="card contact-list">
     <h2>{SITE['company']}</h2>
-    <p>🏢 <b>Resmi Unvan</b><br>{SITE['company']}<br><small class="muted">Grup Şirketimiz: <i>{SITE['group_company']}</i></small></p>
+    <p>🏢 <b>Resmi Unvan</b><br>{SITE['company']}</p>
     <p>📍 <b>Adres (Merkez &amp; Lojistik Depo)</b><br>{SITE['address']}</p>
     <p>📞 <b>Telefon &amp; WhatsApp</b><br><a href="tel:{SITE['phone_tel']}">{SITE['phone']}</a> (<a href="tel:{SITE['phone_tel']}">{SITE['phone_tel']}</a>)</p>
     <p>💬 <b>WhatsApp Toptan Satış Hattı</b><br><a href="{wa_link('Merhaba, toptan madeni yağ tedariki hakkında bilgi almak istiyorum.')}" target="_blank" rel="noopener">{SITE['phone']}</a></p>

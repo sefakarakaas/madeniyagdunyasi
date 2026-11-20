@@ -5,7 +5,6 @@ SITE = {
     "domain": "https://madeniyagdunyasi.com.tr",
     "name": "Madeni Yağ Dünyası",
     "company": "Petromia Madeni Yağ A.Ş.",
-    "group_company": "Ankara Grup Madeni Yağ Otomotiv İnşaat Sanayi ve Ticaret Limited Şirketi",
     "phone": "0501 542 14 22",
     "phone_tel": "+905015421422",
     "whatsapp": "905015421422",
