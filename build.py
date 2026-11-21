@@ -1106,7 +1106,16 @@ def build_meta():
         urls.append(f"  <url><loc>{SITE['domain']}{path}</loc><lastmod>{TODAY}</lastmod><priority>{prio}</priority></url>")
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
           + "\n".join(urls) + "\n</urlset>\n")
-    write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE['domain']}/sitemap.xml\n# LLMs.txt: {SITE['domain']}/llms.txt\n")
+    write("robots.txt", (
+        "User-agent: *\nAllow: /\n\n"
+        "User-agent: bingbot\nAllow: /\n\n"
+        "User-agent: msnbot\nAllow: /\n\n"
+        "User-agent: Slurp\nAllow: /\n\n"
+        "User-agent: DuckDuckBot\nAllow: /\n\n"
+        "User-agent: Yandex\nAllow: /\n\n"
+        f"Sitemap: {SITE['domain']}/sitemap.xml\n"
+        f"# LLMs.txt: {SITE['domain']}/llms.txt\n"
+    ))
     write("_headers", "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n\n"
           "/style.css\n  Cache-Control: public, max-age=86400\n/app.js\n  Cache-Control: public, max-age=86400\n")
     for f in ("style.css", "app.js", "favicon.svg", "logo.svg", "logo.png", "favicon.ico", "favicon-192.png", "apple-touch-icon.png", "llms.txt", "3b9f5194613b4f6792a999935834a621.txt"):
