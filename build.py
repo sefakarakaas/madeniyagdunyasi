@@ -266,6 +266,12 @@ def layout(path, title, description, body, schema=None, active="", chat_topic=""
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{escape(title)}</title>
 <meta name="description" content="{escape(description)}">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="bingbot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="geo.region" content="TR-06">
+<meta name="geo.placename" content="Ostim OSB, Yenimahalle, Ankara">
+<meta name="geo.position" content="39.967;32.747">
+<meta name="ICBM" content="39.967, 32.747">
 <link rel="canonical" href="{url}">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="Petromia Madeni Yağ A.Ş. Kurumsal B2B Bilgi Dosyası (llms.txt)">
 <meta property="og:type" content="website">
@@ -1088,7 +1094,9 @@ def build_404():
 <p><a class="btn" href="/">Ana sayfaya dön</a> <a class="btn btn-ghost" href="/iller/">İlinizi seçin</a></p></section>"""
     html = layout("404.html", "Sayfa Bulunamadı | Madeni Yağ Dünyası", "Sayfa bulunamadı.", body)
     PAGES.remove("/404.html")
-    write("404.html", html.replace('<meta name="description"', '<meta name="robots" content="noindex">\n<meta name="description"'))
+    html = html.replace('<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">', '<meta name="robots" content="noindex">')
+    html = html.replace('<meta name="bingbot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">', '<meta name="bingbot" content="noindex">')
+    write("404.html", html)
 
 
 def build_meta():
@@ -1101,7 +1109,7 @@ def build_meta():
     write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE['domain']}/sitemap.xml\n# LLMs.txt: {SITE['domain']}/llms.txt\n")
     write("_headers", "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n\n"
           "/style.css\n  Cache-Control: public, max-age=86400\n/app.js\n  Cache-Control: public, max-age=86400\n")
-    for f in ("style.css", "app.js", "favicon.svg", "logo.svg", "logo.png", "favicon.ico", "favicon-192.png", "apple-touch-icon.png", "llms.txt"):
+    for f in ("style.css", "app.js", "favicon.svg", "logo.svg", "logo.png", "favicon.ico", "favicon-192.png", "apple-touch-icon.png", "llms.txt", "3b9f5194613b4f6792a999935834a621.txt"):
         src = os.path.join(ROOT, f)
         if os.path.exists(src):
             shutil.copy(src, os.path.join(OUT, f))
