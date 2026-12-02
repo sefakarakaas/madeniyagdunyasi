@@ -366,7 +366,7 @@ OIL_FAQ = [
      "Atık yağlar toprağa, kanalizasyona veya suya dökülemez. Atık Yağların Kontrolü Yönetmeliği kapsamında ayrı biriktirilip lisanslı toplama firmalarına teslim edilmelidir. {il} içindeki lisanslı toplayıcılar için bize danışabilirsiniz."),
 ]
 
-# Ulusal B2B Endüstriyel Tedarik & 81 İle Şantiye/Fabrika Sevkiyatı Odaklı 5 SEO/GEO Blog Yazısı
+# Ulusal B2B Endüstriyel Tedarik & 81 İle Şantiye/Fabrika Sevkiyatı Odaklı 10 SEO/GEO Blog Yazısı
 BLOG_POSTS = [
     {
         "slug": "ibc-tank-mi-208-litre-varil-mi-santiye-ve-fabrikalar-icin-toptan-madeni-yag-maliyet-analizi",
@@ -600,6 +600,315 @@ BLOG_POSTS = [
              "Şehir merkezine uzak baraj, HES, rüzgar santrali veya maden ocağı şantiyeleri için parsiyel nakliye araçlarıyla doğrudan şantiye koordinatına teslimat planlıyoruz ya da en yakın il/ilçe ambar merkezinden şantiye aracınızın alabileceği şekilde organize ediyoruz."),
             ("Sevkiyat öncesi ürünlerin teknik veri föyü (TDS) ve güvenlik bilgi formu (MSDS) paylaşılıyor mu?",
              "Evet. İSG ve kalite kontrol birimlerinizin denetimleri için talep ettiğiniz tüm ürünlerin güncel TDS ve MSDS belgeleri teklif ve fatura aşamasında elektronik olarak iletilmektedir.")
+        ]
+    },
+    {
+        "slug": "jenerator-setleri-ve-kojenerasyon-gaz-motorlarinda-motor-yagi-secimi-ve-bekleme-modu-bakimi",
+        "title": "Jeneratör Setleri ve Kojenerasyon Gaz Motorlarında Motor Yağı Seçimi ve Bekleme Modu Bakımı",
+        "category": "Enerji Santrali & Jeneratör",
+        "date": "2026-12-02",
+        "read_time": "6 dk okuma",
+        "summary": "Hastane, AVM, veri merkezi ve şantiyelerdeki dizel jeneratörlerde bekleme modu yağ yaşlanması; doğalgaz ve biyogaz kojenerasyon motorlarında düşük küllü gaz motoru yağı seçimi ve yağ analizi takibi.",
+        "lead": "Yedek (standby) dizel jeneratörler yılda çok az saat çalışsa da yağları zamanla yaşlanır; sürekli çalışan kojenerasyon gaz motorları ise tamamen farklı bir yağ kimyası ister. İki uygulamaya aynı yağ ve aynı bakım planıyla yaklaşmak, en sık yapılan maliyetli hatadır.",
+        "sections": [
+            {
+                "id": "standby-dizel-jenerator",
+                "heading": "1. Yedek Dizel Jeneratörlerde Bekleme Modu Riskleri",
+                "paragraphs": [
+                    "Hastane, veri merkezi, AVM ve kamu binalarındaki yedek jeneratörler çoğu zaman yalnızca aylık test çalıştırmalarında devreye girer. Kısa ve düşük yüklü çalıştırmalar motorun tam çalışma sıcaklığına ulaşmasını engeller; karterde yoğuşan su ve yanmamış yakıt yağda birikir, yağ asitleşir.",
+                    "Düşük yükte uzun süre çalışan dizel motorlarda egzoz tarafında yakıt ve yağ birikmesi (wet stacking) görülür. Bu nedenle test çalıştırmalarının mümkün olduğunca anlamlı bir yük altında ve motor tam sıcaklığa ulaşacak sürede yapılması önerilir."
+                ],
+                "bullets": [
+                    "Çalışma saati düşük olsa bile motor yağı ve filtreler üretici önerisine göre genellikle yılda en az bir kez değiştirilmelidir.",
+                    "Ağır hizmet dizel jeneratörlerde çoğunlukla SAE 15W-40, API CK-4 / CI-4 sınıfı motor yağı kullanılır; kesin spesifikasyon motor üreticisinin kılavuzundan alınmalıdır.",
+                    "Soğuk iklim bölgelerindeki jeneratörlerde blok ısıtıcı ve doğru kış viskozitesi ilk yük alma anındaki aşınmayı azaltır."
+                ]
+            },
+            {
+                "id": "gaz-motoru-yaglari",
+                "heading": "2. Doğalgaz ve Biyogaz Kojenerasyon Motorlarında Gaz Motoru Yağı",
+                "paragraphs": [
+                    "Sürekli yük altında çalışan doğalgaz kojenerasyon (CHP) motorlarında yakıt temiz yandığı için is oluşumu azdır; ancak yüksek yanma sıcaklığı yağda oksidasyon ve nitrasyonu hızlandırır. Bu motorlar için geliştirilmiş gaz motoru yağları düşük sülfat küllü formülasyona sahiptir.",
+                    "Dizel motor yağlarının yüksek kül içeriği gaz motorlarında supap ve yanma odası birikintilerine, buji kirlenmesine ve vuruntu (detonasyon) riskine yol açabilir. Bu nedenle gaz motorunda dizel motor yağı kullanılmamalıdır.",
+                    "Biyogaz ve çöp gazı (landfill) ile çalışan motorlarda yakıttaki hidrojen sülfür ve halojen bileşikleri asit oluşturur. Bu uygulamalarda asit nötrleştirme kapasitesi (TBN) daha yüksek, motor üreticisi onaylı gaz motoru yağları tercih edilir."
+                ],
+                "table": {
+                    "headers": ["Uygulama", "Tipik Yağ Tipi", "Kritik Özellik", "Bakım Yaklaşımı"],
+                    "rows": [
+                        ["Yedek (standby) dizel jeneratör", "SAE 15W-40 API CK-4 / CI-4", "Korozyon ve asit koruması", "Yıllık değişim, aylık yüklü test"],
+                        ["Sürekli çalışan dizel jeneratör (şantiye / maden)", "SAE 15W-40 API CK-4", "Is dağıtma ve aşınma koruması", "Çalışma saatine göre değişim, yağ analizi"],
+                        ["Doğalgaz kojenerasyon motoru", "Düşük küllü gaz motoru yağı", "Oksidasyon ve nitrasyon dayanımı", "Yağ analizine dayalı değişim"],
+                        ["Biyogaz / çöp gazı motoru", "Yüksek TBN'li gaz motoru yağı", "Asit nötrleştirme kapasitesi", "Sık analiz, TBN/TAN takibi"]
+                    ]
+                }
+            },
+            {
+                "id": "yag-analizi-takibi",
+                "heading": "3. Yağ Analizi ile Değişim Aralığını Optimize Etmek",
+                "paragraphs": [
+                    "Kojenerasyon tesislerinde yağ değişimi takvime göre değil, düzenli yağ analizi sonuçlarına göre planlanmalıdır. Viskozite değişimi, TBN düşüşü ve TAN artışı, oksidasyon ve nitrasyon seviyeleri ile aşınma metalleri (demir, bakır, kurşun) yağın ve motorun durumunu birlikte gösterir.",
+                    "Petromia Madeni Yağ A.Ş. olarak santral ve jeneratör işletmelerine dizel ve gaz motoru yağlarını 208L varil ve 1000L IBC tank ambalajlarda, teknik veri föyü (TDS) ve güvenlik bilgi formu (SDS) ile birlikte Türkiye'nin 81 iline sevk ediyoruz."
+                ]
+            }
+        ],
+        "faqs": [
+            ("Az çalışan yedek jeneratörün yağı neden değiştirilmeli?",
+             "Bekleme süresince yoğuşan su, yakıt seyrelmesi ve oksidasyon nedeniyle yağ asitleşir ve koruyucu özelliğini kaybeder. Bu yüzden çalışma saati düşük olsa da üretici önerisine göre genellikle yılda en az bir kez değiştirilir."),
+            ("Gaz motorunda dizel motor yağı kullanılabilir mi?",
+             "Önerilmez. Dizel yağlarının yüksek kül içeriği gaz motorlarında supap ve yanma odası birikintisine, vuruntu riskine ve buji ömrünün kısalmasına yol açabilir; motor üreticisi onaylı düşük küllü gaz motoru yağı kullanılmalıdır.")
+        ]
+    },
+    {
+        "slug": "kizgin-yag-kazanlari-ve-isi-transfer-yagi-secimi-karbonlasma-ve-degisim-kriterleri",
+        "title": "Kızgın Yağ Kazanları ve Isı Transfer Yağı Seçimi: Karbonlaşma, Analiz ve Değişim Kriterleri",
+        "category": "Endüstriyel Isıl Sistemler",
+        "date": "2026-12-02",
+        "read_time": "6 dk okuma",
+        "summary": "Tekstil, MDF/sunta, laminasyon, asfalt plenti ve gıda tesislerindeki kızgın yağlı ısıtma sistemlerinde ısı transfer yağı seçimi, termal bozunma, karbonlaşma belirtileri ve yıllık analiz kriterleri.",
+        "lead": "Kızgın yağ sistemleri, buhar kazanına gerek kalmadan 250–300°C seviyesinde proses sıcaklığı sağlar. Bu sistemlerde ısı transfer yağının yaşlanması yalnızca verimi düşürmez; parlama noktasının düşmesiyle doğrudan iş güvenliği riskine dönüşür.",
+        "sections": [
+            {
+                "id": "isi-transfer-yagi-nedir",
+                "heading": "1. Isı Transfer Yağı Nedir, Nerelerde Kullanılır?",
+                "paragraphs": [
+                    "Isı transfer yağları; kazanda ısıtılan ve kapalı devrede pres plakalarına, kalandırlara, reaktörlere, asfalt tanklarına ve kurutma silindirlerine ısı taşıyan özel rafine mineral veya sentetik akışkanlardır. Düşük basınçta yüksek sıcaklık sağlamaları en büyük avantajlarıdır.",
+                    "Mineral bazlı ısı transfer yağları genellikle yaklaşık 300°C'ye kadar ana akış sıcaklığında kullanılır; daha yüksek sıcaklıklar için sentetik akışkanlar tercih edilir. Kesin limitler ürünün teknik veri föyünde belirtilen azami ana akış ve film sıcaklığıdır."
+                ],
+                "bullets": [
+                    "Yüksek termal kararlılık ve oksidasyon direnci",
+                    "Düşük karbon kalıntısı (Conradson) ve iyi ısı iletim katsayısı",
+                    "Yüksek parlama noktası ve düşük buhar basıncı",
+                    "Soğuk startta pompalanabilir düşük akma noktası"
+                ]
+            },
+            {
+                "id": "bozunma-ve-karbonlasma",
+                "heading": "2. Termal Bozunma: Hafif Uçucular ve Karbonlaşma",
+                "paragraphs": [
+                    "Isı transfer yağı zamanla iki yönde bozulur. Termal parçalanma (cracking) sonucu hafif uçucu bileşenler oluşur ve parlama noktası düşer. Polimerizasyon ve oksidasyon sonucu ise ağır bileşenler, çamur ve karbon (kok) oluşur; bu birikintiler kazan borularında ısı transferini engelleyerek boru yüzey sıcaklığını daha da artırır ve süreci hızlandırır.",
+                    "Genleşme tankındaki sıcak yağın hava ile teması oksidasyonun en büyük nedenidir. Genleşme tankının soğuk kalması ve mümkünse azot ile örtülmesi yağ ömrünü önemli ölçüde uzatır. Brülör alev ayarının bozulması ve düşük debiyle çalışma ise lokal aşırı ısınmaya yol açar."
+                ]
+            },
+            {
+                "id": "analiz-kriterleri",
+                "heading": "3. Yıllık Yağ Analizinde İzlenmesi Gereken Parametreler",
+                "paragraphs": [
+                    "Sistemdeki yağdan en az yılda bir, çalışma sıcaklığında ve sirkülasyon devam ederken numune alınarak analiz ettirilmelidir. Sonuçlar ürün üreticisinin limitleri ve yeni yağın değerleri ile karşılaştırılarak değerlendirilir."
+                ],
+                "table": {
+                    "headers": ["Parametre", "Neyi Gösterir?", "Dikkat Edilecek Eğilim"],
+                    "rows": [
+                        ["Viskozite (40°C)", "Parçalanma veya polimerizasyon", "Yeni yağa göre belirgin düşüş veya artış"],
+                        ["Parlama noktası (açık ve kapalı kap)", "Hafif uçucu oluşumu", "Belirgin düşüş güvenlik riski oluşturur"],
+                        ["Asitlik (TAN)", "Oksidasyon seviyesi", "Sürekli artış eğilimi"],
+                        ["Karbon kalıntısı / çözünmeyenler", "Çamur ve kok oluşumu", "Artış, kazan borularında birikim riski"],
+                        ["Su içeriği", "Devreye su girişi", "Sistem devreye alınırken pompa kavitasyonu riski"]
+                    ]
+                }
+            },
+            {
+                "id": "devreye-alma-ve-degisim",
+                "heading": "4. Yağ Değişimi, Temizlik ve Devreye Alma",
+                "paragraphs": [
+                    "Analiz sonuçları kritik sınırları aşmışsa yalnızca yağı değiştirmek yeterli olmayabilir; karbonlaşmış sistemlerde uygun temizleme akışkanı ile yıkama yapılması önerilir. Yeni yağ ile devreye alma sırasında sistem, içindeki nemi uzaklaştırmak için yaklaşık 100–120°C aralığında bir süre bekletilerek kademeli şekilde ısıtılmalıdır.",
+                    "Petromia Madeni Yağ A.Ş. olarak ısı transfer yağlarını 208L varil ve IBC tank ambalajlarda, teknik veri föyü ve SDS ile birlikte Türkiye geneline sevk ediyor, ilk dolum hacmine göre karma palet planlıyoruz."
+                ]
+            }
+        ],
+        "faqs": [
+            ("Isı transfer yağı ne zaman değiştirilmeli?",
+             "Sabit bir süre yerine yıllık yağ analizi sonuçlarına göre karar verilmelidir. Parlama noktasında belirgin düşüş, viskozitede büyük değişim, asitlik ve karbon kalıntısındaki artış değişim gerektiğini gösterir."),
+            ("Kızgın yağ sistemine farklı marka yağ eklenebilir mi?",
+             "Aynı tip (mineral veya sentetik) ve uyumlu ürünler genellikle karıştırılabilir; ancak karışım öncesi her iki ürünün teknik veri föyü kontrol edilmeli ve mümkünse üretici onayı alınmalıdır.")
+        ]
+    },
+    {
+        "slug": "kamu-belediye-ve-kurumsal-madeni-yag-ihalelerinde-teknik-sartname-hazirlama-rehberi",
+        "title": "Kamu, Belediye ve Kurumsal Madeni Yağ İhalelerinde Teknik Şartname Hazırlama Rehberi",
+        "category": "B2B Satın Alma & İhale",
+        "date": "2026-12-02",
+        "read_time": "5 dk okuma",
+        "summary": "Belediye, kamu kurumu ve kurumsal filo alımlarında madeni yağ teknik şartnamesinin marka yerine standart, viskozite, üretici onayı ve belge şartlarıyla nasıl yazılacağına dair örnek satırlar.",
+        "lead": "Belediye iş makinesi parkları, kamu araç filoları ve kurumsal satın alma birimlerinde iyi yazılmamış bir madeni yağ şartnamesi, ya rekabeti daraltır ya da düşük kaliteli ürünün kapıdan girmesine izin verir. Doğru şartname markayı değil, performansı tarif eder.",
+        "sections": [
+            {
+                "id": "marka-yerine-standart",
+                "heading": "1. Marka Yerine Performans Standardı Tanımlayın",
+                "paragraphs": [
+                    "Kamu ihalelerinde 4734 sayılı Kamu İhale Kanunu'nun 12. maddesi gereği teknik şartnamede belirli bir marka veya model belirtilemez; zorunlu hallerde ancak “veya dengi” ifadesiyle kullanılabilir. Bu nedenle şartnamenin omurgası viskozite sınıfı, uluslararası performans standartları ve makine üreticisi onaylarıdır.",
+                    "Kurumsal (özel sektör) alımlarında yasal zorunluluk olmasa da standart bazlı şartname, alternatif tedarikçilerden karşılaştırılabilir teklif almayı kolaylaştırır."
+                ]
+            },
+            {
+                "id": "ornek-sartname-satirlari",
+                "heading": "2. Ürün Grubuna Göre Örnek Teknik Şartname Satırları",
+                "paragraphs": [
+                    "Aşağıdaki satırlar genel bir başlangıç örneğidir; kurumunuzun makine ve araç parkındaki üretici kılavuzlarına göre güncellenmelidir."
+                ],
+                "table": {
+                    "headers": ["Ürün Grubu", "Viskozite / Sınıf", "Performans Standardı", "Örnek OEM Onayı / Ek Şart"],
+                    "rows": [
+                        ["Ağır vasıta ve iş makinesi motor yağı", "SAE 15W-40 veya 10W-40", "API CK-4, ACEA E8 / E11", "MB 228.31, Volvo VDS-4.5 veya eşdeğeri"],
+                        ["Hidrolik yağ", "ISO VG 46 / 68", "ISO 11158 HM veya DIN 51524-2 HLP", "Kış şartları için HVLP (DIN 51524-3)"],
+                        ["Dişli / diferansiyel yağı", "SAE 80W-90 / 85W-140", "API GL-5", "Kilitli diferansiyellerde LS ibaresi"],
+                        ["Powershift şanzıman yağı", "SAE 10W / 30", "CAT TO-4", "Islak fren uyumu"],
+                        ["Gres", "NLGI 2", "DIN 51825 KP2K-30", "Lityum veya lityum kompleks"],
+                        ["AdBlue", "—", "ISO 22241", "Ambalaj üzerinde parti ve üretim bilgisi"]
+                    ]
+                }
+            },
+            {
+                "id": "belge-ve-teslimat-sartlari",
+                "heading": "3. Belge, Ambalaj ve Teslimat Şartları",
+                "paragraphs": [
+                    "Teknik uygunluğun kabul aşamasında doğrulanabilmesi için şartnameye belge ve teslimat maddeleri eklenmelidir. Bu maddeler, sahte veya düşük kaliteli ürün riskini en aza indirir."
+                ],
+                "bullets": [
+                    "Her ürün için Türkçe teknik veri föyü (TDS) ve güvenlik bilgi formu (SDS) teklifle birlikte sunulmalıdır.",
+                    "Teslim edilen ürünlerin parti numarası ve üretim tarihi ambalaj üzerinde okunabilir olmalı, üretim tarihi teslimden itibaren makul bir süreyi aşmamalıdır.",
+                    "İdare gerektiğinde teslim alınan partiden numune alarak bağımsız laboratuvarda analiz yaptırabilmelidir.",
+                    "Ambalaj tipi (20L, 208L varil, 1000L IBC) ve kısmi teslim takvimi açıkça belirtilmelidir.",
+                    "Atık yağ ve boş ambalajların lisanslı firmalara tesliminde yüklenicinin sorumlulukları tanımlanmalıdır."
+                ]
+            },
+            {
+                "id": "teklif-sureci",
+                "heading": "4. Teklif ve Sevkiyat Süreci",
+                "paragraphs": [
+                    "Petromia Madeni Yağ A.Ş. olarak kamu kurumları, belediyeler ve kurumsal filolar için şartnameye uygun ürün eşleştirmesi, TDS/SDS dosyaları ve kısmi teslim planı içeren teklifler hazırlıyor; Ankara merkez depomuzdan 81 ile faturalı ve irsaliyeli sevkiyat yapıyoruz."
+                ]
+            }
+        ],
+        "faqs": [
+            ("Madeni yağ şartnamesinde marka yazılabilir mi?",
+             "Kamu ihalelerinde 4734 sayılı Kanun'un 12. maddesi gereği teknik şartnamede marka belirtilemez; zorunlu hallerde ancak “veya dengi” ifadesiyle kullanılabilir. Bu nedenle viskozite, performans standardı ve OEM onayı esas alınmalıdır."),
+            ("Teslim alınan yağın şartnameye uygunluğu nasıl kontrol edilir?",
+             "Ambalaj üzerindeki ürün adı, parti numarası ve üretim tarihi teklif edilen TDS ile karşılaştırılır; şüphe halinde partiden numune alınarak bağımsız laboratuvarda viskozite ve temel parametre analizi yaptırılır.")
+        ]
+    },
+    {
+        "slug": "beton-mikser-ve-beton-pompasi-kamyonlarinda-tambur-reduktoru-hidrolik-ve-motor-yag-bakim-plani",
+        "title": "Beton Mikseri ve Beton Pompası Kamyonlarında Tambur Redüktörü, Hidrolik ve Motor Yağı Bakım Planı",
+        "category": "Hazır Beton & Filo Bakımı",
+        "date": "2026-12-02",
+        "read_time": "5 dk okuma",
+        "summary": "Hazır beton tesislerinin mikser ve pompa filolarında tambur redüktörü dişli yağı, hidrolik tahrik yağı, motor yağı ve gresleme noktalarını kapsayan günlük, haftalık ve periyodik bakım planı.",
+        "lead": "Bir transmikserin arızası yalnızca bir aracı değil, beton dökümü süren şantiyeyi ve santrali de durdurur. Tambur redüktörü, hidrolik tahrik ve gresleme noktaları; motor bakımı kadar sistematik takip edilmesi gereken üç kritik bileşendir.",
+        "sections": [
+            {
+                "id": "tambur-reduktoru",
+                "heading": "1. Tambur Redüktörü: Planet Dişli Grubu Yağlaması",
+                "paragraphs": [
+                    "Transmikser tamburu, hidrolik motorla tahrik edilen planet dişli redüktörü üzerinden döner. Bu redüktör, dolu tamburun ağırlığı ve sürekli dönüş nedeniyle yüksek yük ve darbe altında çalışır.",
+                    "Redüktör üreticileri çoğunlukla API GL-5 sınıfı SAE 80W-90 / 85W-90 dişli yağı veya ISO VG 220 seviyesinde EP endüstriyel dişli yağı önerir; kesin tip ve miktar redüktör etiketinde ve kılavuzda yer alır. İlk değişim genellikle rodaj sonrasında, sonraki değişimler üreticinin belirttiği çalışma saati veya yıllık periyotla yapılır."
+                ]
+            },
+            {
+                "id": "hidrolik-tahrik",
+                "heading": "2. Hidrolik Tahrik ve Beton Pompası Hidrolik Sistemi",
+                "paragraphs": [
+                    "Mikser tamburunu döndüren hidrolik pompa-motor devresi ve beton pompalarının büyük hacimli hidrolik sistemleri genellikle ISO VG 46 hidrolik yağ ile çalışır. Kış aylarında soğuk bölgelerde yüksek viskozite indeksli HVLP 46 yağ, soğuk çalıştırmada pompa kavitasyonunu azaltır.",
+                    "Beton pompalarında araç ve bom her gün yüksek basınçlı suyla yıkandığından hidrolik tanka su girişi önemli bir risktir. Süt beyazı/bulanık görünüm su karışımına işaret eder; tank havalandırma filtresi ve kapak contaları düzenli kontrol edilmelidir."
+                ]
+            },
+            {
+                "id": "bakim-plani",
+                "heading": "3. Örnek Filo Bakım Planı",
+                "paragraphs": [
+                    "Aşağıdaki plan genel bir çerçevedir; aralıklar araç ve ekipman üreticisinin kılavuzuna göre uyarlanmalıdır."
+                ],
+                "table": {
+                    "headers": ["Periyot", "Kontrol / İşlem", "Önerilen Ürün Tipi"],
+                    "rows": [
+                        ["Günlük", "Tambur makara ve yatakları, pompa S-boru / kayar valf yatakları gresleme", "Suya dayanıklı EP 2 lityum kompleks veya kalsiyum sülfonat gres"],
+                        ["Günlük", "Motor yağı ve hidrolik tank seviye kontrolü", "—"],
+                        ["Haftalık", "Redüktör yağ seviyesi ve sızıntı kontrolü", "API GL-5 80W-90 / 85W-90 veya ISO VG 220 EP"],
+                        ["Motor bakım periyodu", "Motor yağı ve filtre değişimi", "SAE 10W-40 / 15W-40 API CK-4"],
+                        ["Yıllık / üretici periyodu", "Redüktör yağı, hidrolik yağ ve filtre değişimi", "ISO VG 46 HM / HVLP 46"]
+                    ]
+                }
+            },
+            {
+                "id": "filo-tedarigi",
+                "heading": "4. Hazır Beton Tesislerine Toplu Tedarik",
+                "paragraphs": [
+                    "Petromia Madeni Yağ A.Ş. olarak hazır beton tesislerinin mikser ve pompa filolarına motor yağı, hidrolik yağ, dişli yağı ve gresi tek karma palet sevkiyatında, 208L varil ve IBC tank ambalajlarında Türkiye'nin 81 iline gönderiyoruz."
+                ],
+                "bullets": [
+                    "Filo büyüklüğüne göre yıllık tüketim tahmini ve stok planı",
+                    "Araç bazında etiketlenmiş filtre setleri",
+                    "TDS ve SDS belgeleriyle birlikte faturalı sevkiyat"
+                ]
+            }
+        ],
+        "faqs": [
+            ("Mikser tambur redüktörüne hangi yağ konur?",
+             "Çoğu redüktör üreticisi API GL-5 sınıfı SAE 80W-90 / 85W-90 dişli yağı veya ISO VG 220 EP endüstriyel dişli yağı önerir. Kesin tip ve miktar için redüktör etiketine ve kılavuzuna bakılmalıdır."),
+            ("Beton pompasının hidrolik yağı neden süt rengine döner?",
+             "Süt beyazı görünüm genellikle hidrolik yağa su karıştığını gösterir. Yıkama sırasında havalandırma ve kapak contalarından su girişi kontrol edilmeli, yağ analiz ettirilip gerekirse değiştirilmelidir.")
+        ]
+    },
+    {
+        "slug": "hidrolik-sistemlerde-yag-temizligi-iso-4406-kodu-ve-offline-filtrasyon-rehberi",
+        "title": "Hidrolik Sistemlerde Yağ Temizliği: ISO 4406 Kodu, Hedef Temizlik Seviyeleri ve Offline Filtrasyon",
+        "category": "Hidrolik Sistem Mühendisliği",
+        "date": "2026-12-02",
+        "read_time": "6 dk okuma",
+        "summary": "Hidrolik arızaların büyük kısmına yol açan partikül kirliliğinin ISO 4406 koduyla ölçülmesi, pompa ve valf tipine göre hedef temizlik seviyeleri, filtreli dolum, offline filtrasyon ve su kontrolü.",
+        "lead": "Hidrolik pompa ve valf arızalarının en yaygın nedeni yağın kendisi değil, yağın içindeki göze görünmeyen partiküllerdir. Yeni varilden dökülen yağ bile çoğu zaman servo ve oransal valfli sistemlerin istediği temizlik seviyesinin üzerindedir.",
+        "sections": [
+            {
+                "id": "iso-4406-nedir",
+                "heading": "1. ISO 4406 Temizlik Kodu Nasıl Okunur?",
+                "paragraphs": [
+                    "ISO 4406, 1 ml yağdaki partikül sayısını üç boyut eşiğinde ifade eder: 4 µm(c), 6 µm(c) ve 14 µm(c) ve üzeri. Örneğin 19/17/14 kodu, her boyut aralığındaki partikül sayısını gösteren üç ayrı aralık numarasıdır.",
+                    "Kod numaraları arasındaki her bir basamak, partikül sayısında yaklaşık iki katlık farka karşılık gelir. Yani 18/16/13 seviyesindeki bir yağ, 21/19/16 seviyesindeki yağdan kabaca sekiz kat daha temizdir."
+                ]
+            },
+            {
+                "id": "hedef-temizlik",
+                "heading": "2. Bileşen Tipine Göre Tipik Hedef Temizlik Seviyeleri",
+                "paragraphs": [
+                    "Hedef seviyeler sistem basıncı, bileşen hassasiyeti ve üretici önerisine göre belirlenir. Aşağıdaki değerler sektörde yaygın kullanılan genel referanslardır."
+                ],
+                "table": {
+                    "headers": ["Sistem / Bileşen", "Tipik Hedef ISO 4406 Kodu"],
+                    "rows": [
+                        ["Servo ve oransal valfli sistemler", "16/14/11 veya daha temiz"],
+                        ["Pistonlu ve paletli pompalar (yüksek basınç)", "17/15/12 – 18/16/13"],
+                        ["Dişli pompalı mobil sistemler", "19/17/14 civarı"],
+                        ["Varilden gelen yeni yağ (filtresiz)", "Çoğunlukla 20/18/15 ve üzeri olabilir"]
+                    ]
+                }
+            },
+            {
+                "id": "offline-filtrasyon",
+                "heading": "3. Filtreli Dolum ve Offline (Bypass) Filtrasyon",
+                "paragraphs": [
+                    "Kirliliği önlemenin en ucuz yolu, kirlenmiş yağı sisteme hiç sokmamaktır. Yeni yağ, filtre arabası (filtreli transfer ünitesi) ile tanka basılmalı; açık huni ve kova ile dolum yapılmamalıdır.",
+                    "Offline (böbrek döngüsü) filtrasyon, ana devreden bağımsız küçük bir pompa ve yüksek verimli filtre ile tank yağını sürekli temizler. Filtre seçiminde beta oranı (ör. βx ≥ 200 veya 1000) ve mikron değeri birlikte değerlendirilir."
+                ],
+                "bullets": [
+                    "Tank havalandırmasında nem tutucu (desikant) hava filtresi kullanın.",
+                    "Varilleri yatay ve tıpaları saat 3 – 9 pozisyonunda olacak şekilde, kapalı alanda depolayın.",
+                    "Farklı yağlar için ayrı ve etiketli transfer pompası ile hortum kullanın.",
+                    "Hidrolik yağda su içeriğini izleyin; çoğu sistem için birkaç yüz ppm'in üzerindeki su, oksidasyon ve aşınmayı hızlandırır."
+                ]
+            },
+            {
+                "id": "analiz-ve-tedarik",
+                "heading": "4. Partikül Sayımı ve Tedarik Desteği",
+                "paragraphs": [
+                    "Kritik makinelerde periyodik yağ analizine ISO 4406 partikül sayımı ve Karl Fischer su tayini eklenmesi, pompa ve valf arızalarını belirti vermeden önce yakalamayı sağlar.",
+                    "Petromia Madeni Yağ A.Ş. olarak ISO VG 32 / 46 / 68 HM ve HVLP hidrolik yağlarını 208L varil ve 1000L IBC tank ambalajlarında, makine parkınıza uygun hidrolik filtrelerle birlikte Türkiye'nin 81 iline sevk ediyoruz."
+                ]
+            }
+        ],
+        "faqs": [
+            ("Varilden yeni açılan hidrolik yağ temiz değil mi?",
+             "Her zaman değil. Dolum, taşıma ve depolama sırasında partikül alabilir; yeni yağ bile hassas valfli sistemlerin hedef temizlik seviyesinin üzerinde olabilir. Bu nedenle filtreli dolum önerilir."),
+            ("ISO 4406 kodunda bir basamak düşmek ne anlama gelir?",
+             "Her bir kod basamağı partikül sayısında yaklaşık iki katlık farka karşılık gelir; üç basamak iyileşme, yaklaşık sekiz kat daha temiz yağ demektir.")
         ]
     },
 ]
