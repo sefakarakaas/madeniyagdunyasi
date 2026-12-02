@@ -10,9 +10,9 @@ SITE = {
     "whatsapp": "905015421422",
     "email": "info@madeniyagdunyasi.com.tr",
     "sales_email": "satis@madeniyagdunyasi.com.tr",
-    "address": "Ostim OSB Mah. 1229. Cad. No:7 Yenimahalle / Ankara",
-    "street_address": "Ostim OSB Mah. 1229. Cad. No:7",
-    "maps": "https://www.google.com/maps/search/?api=1&query=Ostim+OSB+Mah.+1229.+Cad.+No:7+Yenimahalle+Ankara",
+    "address": "Çamlıca, 147. Sk, 06100 Yenimahalle / Ankara",
+    "street_address": "Çamlıca, 147. Sk",
+    "maps": "https://www.google.com/maps/search/?api=1&query=39.9582091,32.7738818",
     "hours": "Pazartesi–Cumartesi 08:30–19:00",
 }
 
@@ -570,7 +570,7 @@ BLOG_POSTS = [
                 "id": "sevkiyat-modelleri",
                 "heading": "1. Sipariş Tonajına Göre 3 Temel Sevkiyat Modeli",
                 "paragraphs": [
-                    "Petromia Madeni Yağ A.Ş. merkez deposu (Ostim OSB Mah. 1229. Cad. No:7 Yenimahalle / Ankara), şehirlerarası nakliye ambarlarına ve ana otoyol bağlantılarına dakikalar mesafededir. Siparişinizin ağırlığına ve aciliyetine göre en düşük birim navlun maliyetini şu 3 modelle kurguluyoruz:"
+                    "Petromia Madeni Yağ A.Ş. merkez deposu (Çamlıca, 147. Sk, 06100 Yenimahalle / Ankara), şehirlerarası nakliye ambarlarına ve ana otoyol bağlantılarına dakikalar mesafededir. Siparişinizin ağırlığına ve aciliyetine göre en düşük birim navlun maliyetini şu 3 modelle kurguluyoruz:"
                 ],
                 "table": {
                     "headers": ["Sevkiyat Yöntemi", "İdeal Sipariş Hacmi", "Teslimat Süresi (Ankara Çıkışlı)", "Lojistik Avantajı"],

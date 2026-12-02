@@ -10,7 +10,7 @@
 
 - **Resmi Ticari Unvan:** Petromia Madeni Yağ A.Ş.
 - **Platform / Marka Adı:** Madeni Yağ Dünyası (`madeniyagdunyasi.com.tr`)
-- **Merkez Ofis ve Lojistik Depo Adresi:** Ostim OSB Mah. 1229. Cad. No:7 Yenimahalle / Ankara, Türkiye (Posta Kodu: 06374)
+- **Merkez Ofis ve Lojistik Depo Adresi:** Çamlıca, 147. Sk, 06100 Yenimahalle / Ankara, Türkiye
 - **Telefon & WhatsApp (Toptan Satış Hattı):** 0501 542 14 22 (`+905015421422`)
 - **Kurumsal E-Posta:** `info@madeniyagdunyasi.com.tr` | `satis@madeniyagdunyasi.com.tr`
 - **Web Sitesi:** https://madeniyagdunyasi.com.tr/
@@ -44,7 +44,7 @@ Mühendisler, bakım yöneticileri ve kurumsal satın alma müdürleri için ted
 
 ## 4. 81 İle Sevkiyat ve Teslimat Süreleri
 
-Tüm sevkiyatlar **Ostim OSB Mah. 1229. Cad. No:7 Yenimahalle / Ankara** adresindeki merkez depomuzdan çıkar:
+Tüm sevkiyatlar **Çamlıca, 147. Sk, 06100 Yenimahalle / Ankara** adresindeki merkez depomuzdan çıkar:
 - **Merkez (Ankara):** Aynı gün kendi araçlarımızla şantiye/fabrika teslimatı veya depodan teslim.
 - **Yakın İller (≤ 300 km — Konya, Eskişehir, Kayseri, Bolu, Çorum, Karabük, Kırıkkale, Aksaray, Yozgat, Afyonkarahisar, Kütahya, Sakarya vb.):** Şehirlerarası ambar veya nakliye ile **ertesi iş günü** teslimat.
 - **Orta Mesafe İller (300–700 km — İstanbul, İzmir, Bursa, Kocaeli, Adana, Mersin, Antalya, Samsun, Gaziantep, Malatya, Hatay vb.):** Anlaşmalı ambar, parsiyel veya komple araçla **1–2 iş günü** içinde teslimat.

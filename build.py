@@ -178,7 +178,7 @@ def layout(path, title, description, body, schema=None, active="", chat_topic=""
         "streetAddress": SITE["street_address"],
         "addressLocality": "Yenimahalle",
         "addressRegion": "Ankara",
-        "postalCode": "06374",
+        "postalCode": "06100",
         "addressCountry": "TR",
     }
     offer_catalog = build_offer_catalog_schema()
@@ -245,6 +245,8 @@ def layout(path, title, description, body, schema=None, active="", chat_topic=""
         "currenciesAccepted": "TRY",
         "paymentAccepted": "Ticari Fatura, Havale, EFT, Kurumsal Kredi Kartı, Nakit",
         "address": postal_address,
+        "geo": {"@type": "GeoCoordinates", "latitude": 39.9582091, "longitude": 32.7738818},
+        "hasMap": SITE["maps"],
         "areaServed": "TR",
         "openingHours": "Mo-Sa 08:30-19:00",
         "hasOfferCatalog": {"@id": SITE["domain"] + "/#offercatalog"},
@@ -269,9 +271,9 @@ def layout(path, title, description, body, schema=None, active="", chat_topic=""
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <meta name="bingbot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <meta name="geo.region" content="TR-06">
-<meta name="geo.placename" content="Ostim OSB, Yenimahalle, Ankara">
-<meta name="geo.position" content="39.967;32.747">
-<meta name="ICBM" content="39.967, 32.747">
+<meta name="geo.placename" content="Çamlıca, Yenimahalle, Ankara">
+<meta name="geo.position" content="39.9582;32.7739">
+<meta name="ICBM" content="39.9582, 32.7739">
 <link rel="canonical" href="{url}">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="Petromia Madeni Yağ A.Ş. Kurumsal B2B Bilgi Dosyası (llms.txt)">
 <meta property="og:type" content="website">
@@ -488,7 +490,7 @@ def build_home():
         ("Şantiyeye ve fabrikalara varil ve IBC bazında doğrudan sevkiyat yapıyor musunuz?",
          "Evet. Petromia Madeni Yağ A.Ş. olarak Türkiye genelindeki şantiye, hafriyat sahası, maden ocağı ve fabrikalara 1000L IBC tank, 208L sac varil ve 20L/16Kg kova-teneke bazında doğrudan sevkiyat gerçekleştiriyoruz."),
         ("81 ile ambar gönderimi ve nakliye süreci nasıl çalışır?",
-         "Ankara Ostim OSB (Ostim OSB Mah. 1229. Cad. No:7 Yenimahalle / Ankara) merkez depomuzdan çıkan siparişler; ilinize ve tonaja göre anlaşmalı şehirlerarası ambar, parsiyel kamyon veya komple tır nakliyesi ile gönderilir. Yakın illere ertesi iş günü, en uzak illere ise 2–3 iş günü içinde teslimat sağlanır."),
+         "Ankara Yenimahalle (Çamlıca, 147. Sk, 06100 Yenimahalle / Ankara) merkez depomuzdan çıkan siparişler; ilinize ve tonaja göre anlaşmalı şehirlerarası ambar, parsiyel kamyon veya komple tır nakliyesi ile gönderilir. Yakın illere ertesi iş günü, en uzak illere ise 2–3 iş günü içinde teslimat sağlanır."),
         ("Hangi viskozite ve spesifikasyonlarda üretim/tedarik sağlıyorsunuz?",
          "Hidrolik sistem yağlarında ISO VG 32/46/68/100 (HM/HVLP), ağır hizmet dizel motor yağlarında SAE 15W-40 ve 10W-40 (API CI-4/CJ-4/CK-4), şanzıman ve diferansiyel yağlarında SAE 80W-90, 85W-140 (API GL-4/GL-5) ve CAT TO-4 (SAE 10W/30/50), endüstriyel kızak ve dişli yağlarında ISO VG 68–680 (CLP EP) ile NLGI EP 2/3 ağır hizmet greslerinin toptan tedarikini sağlıyoruz."),
         ("Minimum toptan sipariş miktarı ve kurumsal faturalandırma koşulları nelerdir?",
