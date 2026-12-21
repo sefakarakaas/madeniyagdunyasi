@@ -13,7 +13,7 @@ from html import escape
 from urllib.parse import quote
 
 from data import (BLOG_POSTS, BRANDS, CATEGORIES, GEO_DIRECT_ANSWER, OIL_FAQ,
-                  PROVINCES, PROVINCES_BY_KM, REGION_NOTES, SECTORS, SITE,
+                  PROVINCES, PROVINCES_BY_KM, PROVINCE_DETAILS, REGION_NOTES, SECTORS, SITE,
                   TECH_SUPPLY_TABLE, ZONES)
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -385,7 +385,9 @@ def product_card(item, cat):
             f'<a class="btn-stock" href="{wa_link(stock_msg)}" target="_blank" rel="noopener" '
             f'data-stock>{WA_SVG}<span>Stok için bilgilendir</span></a>'
             f'<button class="btn-add" type="button" data-add data-brand="{escape(label)}" '
-            f'aria-label="{escape(label)} {escape(item["name"])} sepete ekle">+ Sepet</button></li>')
+            f'aria-label="{escape(label)} {escape(item["name"])}, {escape(item["pack"][0])}, sepete ekle">+ Sepet</button></li>')
+    custom_msg = (f"Merhaba, {item['name']} için listede olmayan bir ambalaj/hacim "
+                  f"(ör. varil, IBC veya dökme) için teklif almak istiyorum. Marka, miktar ve teslimat ili: ")
     return f"""<article class="product">
   <span class="tag">{escape(cat['short'])}</span>
   <h3>{escape(item['name'])}</h3>
@@ -398,6 +400,8 @@ def product_card(item, cat):
     </div>
     <p class="brand-label">{escape(item['brand_label'])}</p>
     <ul class="brand-list">{''.join(rows)}</ul>
+    <p class="pack-note" data-pack-note aria-live="polite">Sepete eklenecek ambalaj: <b>{escape(item['pack'][0])}</b></p>
+    <p class="pack-custom"><a href="{wa_link(custom_msg)}" target="_blank" rel="noopener" data-custom-volume>Aradığınız ambalaj yok mu? Özel hacim teklifi alın →</a></p>
   </div>
 </article>"""
 
@@ -754,6 +758,33 @@ def nearest(p, n=6):
     return (same + rest)[:n]
 
 
+DETAIL_LABELS = [
+    ("rota", "Taşıma rotası"),
+    ("son_siparis", "Son sipariş saati"),
+    ("ilce_farki", "İlçe farkları"),
+    ("mal_kabul", "Mal kabul ve boşaltma koşulları"),
+    ("ornek_sevkiyat", "Örnek sevkiyat"),
+]
+
+
+def province_details_html(p):
+    """data.PROVINCE_DETAILS içinde doğrulanmış bilgi varsa il sayfasına sevkiyat ayrıntıları ekler."""
+    d = PROVINCE_DETAILS.get(p["plate"]) or {}
+    rows = [(lbl, d[k]) for k, lbl in DETAIL_LABELS if d.get(k)]
+    if not rows:
+        return ""
+    items = "".join(f"<li><b>{escape(lbl)}</b><span>{escape(val)}</span></li>" for lbl, val in rows)
+    checked = (f'<p class="muted">Son kontrol: {escape(d["kontrol_tarihi"])}. Güncel stok ve teslim saati sipariş sırasında teyit edilir.</p>'
+               if d.get("kontrol_tarihi") else "")
+    return f"""<section class="section wrap">
+  <div class="section-head"><span class="eyebrow">{escape(p['name'])} sevkiyat ayrıntıları</span><h2>{escape(dative(p['name']))} sevkiyatta bilmeniz gerekenler</h2></div>
+  <ul class="methods">{items}</ul>
+  {checked}
+</section>
+
+"""
+
+
 def build_province(p):
     name = p["name"]
     t = p["tier"]
@@ -841,7 +872,7 @@ def build_province(p):
   </div>
 </section>
 
-<section class="section wrap narrow">
+{province_details_html(p)}<section class="section wrap narrow">
   <div class="section-head"><span class="eyebrow">Sık sorulan sorular</span><h2>Madeni yağ hakkında merak edilenler</h2></div>
   {faq}
 </section>
@@ -1119,7 +1150,10 @@ def build_meta():
         f"# LLMs.txt: {SITE['domain']}/llms.txt\n"
     ))
     write("_headers", "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n\n"
-          "/style.css\n  Cache-Control: public, max-age=86400\n/app.js\n  Cache-Control: public, max-age=86400\n")
+          "/style.css\n  Cache-Control: public, max-age=86400\n/app.js\n  Cache-Control: public, max-age=86400\n\n"
+          "/llms.txt\n  Content-Type: text/plain; charset=utf-8\n\n"
+          "/robots.txt\n  Content-Type: text/plain; charset=utf-8\n\n"
+          "/3b9f5194613b4f6792a999935834a621.txt\n  Content-Type: text/plain; charset=utf-8\n")
     for f in ("style.css", "app.js", "favicon.svg", "logo.svg", "logo.png", "favicon.ico", "favicon-192.png", "apple-touch-icon.png", "llms.txt", "3b9f5194613b4f6792a999935834a621.txt"):
         src = os.path.join(ROOT, f)
         if os.path.exists(src):
