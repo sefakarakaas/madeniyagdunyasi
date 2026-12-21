@@ -55,8 +55,23 @@
       var found = cart.filter(function (i) { return i.name === p.name && i.pack === pack && i.brand === brand; })[0];
       if (found) found.qty += qty; else cart.push({ name: p.name, brand: brand, cat: p.cat, pack: pack, qty: qty });
       save();
-      toast("✔ " + (brand ? brand + " " : "") + p.name + " sepete eklendi");
+      toast("✔ " + (brand ? brand + " " : "") + p.name + " (" + qty + " x " + pack + ") sepete eklendi");
     });
+  });
+
+  // Seçili ambalajı "Sepet" düğmelerinin yanında ve erişilebilir adlarında göster
+  $$("[data-product]").forEach(function (box) {
+    var sel = $("[data-pack]", box), note = $("[data-pack-note]", box);
+    if (!sel) return;
+    var p = JSON.parse(box.getAttribute("data-product"));
+    function sync() {
+      if (note) note.innerHTML = "Sepete eklenecek ambalaj: <b>" + esc(sel.value) + "</b>";
+      $$("[data-add]", box).forEach(function (btn) {
+        btn.setAttribute("aria-label", (btn.getAttribute("data-brand") || "") + " " + p.name + ", " + sel.value + ", sepete ekle");
+      });
+    }
+    sel.addEventListener("change", sync);
+    sync();
   });
 
   // Stok butonu: seçili ambalaj bilgisini mesaja ekle

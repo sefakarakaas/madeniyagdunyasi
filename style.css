@@ -125,6 +125,9 @@ input:focus,select:focus,textarea:focus{outline:3px solid rgba(245,163,0,.35);bo
 .btn-stock:hover{background:var(--wa-d)}
 .btn-add{border:1px solid var(--line);background:#fff;border-radius:7px;padding:6px 8px;font:inherit;font-size:.76rem;font-weight:700;cursor:pointer;color:var(--ink2);white-space:nowrap}
 .btn-add:hover{border-color:var(--amber);background:#fff8e6}
+.pack-note{margin:8px 0 2px;font-size:.8rem;color:var(--ink2)}
+.pack-custom{margin:2px 0 0;font-size:.78rem}
+.pack-custom a{color:var(--muted);font-weight:600}
 
 .steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
 .steps li{background:#fff;border-radius:var(--radius);padding:22px;border:1px solid var(--line);counter-increment:s}
