@@ -760,6 +760,7 @@ def nearest(p, n=6):
 
 DETAIL_LABELS = [
     ("rota", "Taşıma rotası"),
+    ("teslimat_noktalari", "Teslimat yaptığımız yerler"),
     ("son_siparis", "Son sipariş saati"),
     ("ilce_farki", "İlçe farkları"),
     ("mal_kabul", "Mal kabul ve boşaltma koşulları"),

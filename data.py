@@ -330,17 +330,23 @@ PROVINCES_BY_KM = sorted(PROVINCES, key=lambda p: p["km"])
 # önce bu sayfaların organik teklif oranı izlenmeli.
 # Yalnızca gerçek ve doğrulanabilir bilgi girin; boş bırakılan alan sayfada
 # gösterilmez. Anahtar: plaka numarası.
-# Örnek:
-#   68: {
-#       "rota": "Ankara Ostim → Aksaray (D750 / O-21 güzergâhı), ambar hattı",
-#       "son_siparis": "Hafta içi 15:00'e kadar verilen siparişler aynı gün yüklenir",
-#       "ilce_farki": "Merkez dışı ilçelerde +1 iş günü",
-#       "mal_kabul": "Varil/IBC indirmesi için şantiyede forklift veya vinç gerekir",
-#       "ornek_sevkiyat": "Kasım 2026: bir yol yapım firmasına 6 varil HM 68, ertesi iş günü teslim",
-#       "kontrol_tarihi": "2026-12",
-#   },
+# Kullanılabilen alanlar: rota, teslimat_noktalari, son_siparis, ilce_farki, mal_kabul,
+# ornek_sevkiyat, kontrol_tarihi.
 # ---------------------------------------------------------------------------
-PROVINCE_DETAILS = {}
+def _sevkiyat(ile):
+    return {
+        "teslimat_noktalari": f"{ile} ek olarak yol üzerindeki KGM (Karayolları) noktalarına da teslimat yapıyoruz.",
+        "son_siparis": "Aynı gün çıkış için son sipariş saati 13.30",
+    }
+
+
+PROVINCE_DETAILS = {
+    6: _sevkiyat("Ankara'ya"),
+    14: _sevkiyat("Bolu'ya"),
+    42: _sevkiyat("Konya'ya"),
+    71: _sevkiyat("Kırıkkale'ye"),
+    78: _sevkiyat("Karabük'e"),
+}
 
 # Her ürün için 4–6 marka (yağ grupları) / uyumlu makine markaları (parça-filtre)
 _BRAND_SETS = [
