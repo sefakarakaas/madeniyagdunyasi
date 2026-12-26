@@ -684,18 +684,50 @@ def nearest(p, n=6):
     return (same + rest)[:n]
 
 
+def province_map_html():
+    """Ankara merkezli sevkiyat haritası. SVG temel sürümdür; harita.js destekleyen tarayıcıda 3B'ye çevirir."""
+    with open(os.path.join(ROOT, "harita", "iller.json"), encoding="utf-8") as f:
+        shapes = json.load(f)
+    paths = ""
+    for p in PROVINCES_BY_KM[::-1]:
+        s, k, name = shapes[str(p["plate"])], p["tier"]["key"], escape(p["name"])
+        paths += (f'<a href="/iller/{p["slug"]}/" class="il-{k}" data-plaka="{p["plate"]}" data-ad="{name}" data-sure="{k}" '
+                  f'data-eta="{p["tier"]["eta"]}" data-km="{p["km"]}" data-mx="{s["m"][0]}" data-my="{s["m"][1]}" data-r="{s["r"]}" '
+                  f'tabindex="-1"><title>{name}: {p["tier"]["eta"]}</title><path d="{s["d"]}"/></a>')
+    buttons = ""
+    for k, label in [("merkez", "Aynı gün"), ("yakin", "Ertesi iş günü"), ("orta", "1–2 iş günü"), ("uzak", "2–3 iş günü")]:
+        count = sum(p["tier"]["key"] == k for p in PROVINCES)
+        buttons += (f'<button type="button" class="sure sure-{k}" data-sure-suz="{k}" aria-pressed="false" disabled>'
+                    f'<i></i>{label} <small>{count} il</small></button>')
+    center = PROVINCES_BY_KM[0]
+    return f"""<section class="wrap harita" data-harita="/harita-3d.js?v={asset_version('harita-3d.js')}" aria-label="Teslimat süresi haritası">
+  <div class="harita-sahne">
+    <div class="harita-kutu" data-harita-kutu>
+      <svg viewBox="16 138 1019 455" role="group" aria-label="Ankara'dan illere teslimat süreleri">{paths}</svg>
+    </div>
+    <div class="harita-kart" data-harita-kart data-sure="merkez">
+      <b data-k-ad>{center['name']}</b>
+      <span class="harita-sure" data-k-sure>{center['tier']['eta']}</span>
+      <span data-k-km>Merkez depo</span>
+      <a data-k-link href="/iller/{center['slug']}/">{center['name']} sevkiyat ayrıntıları →</a>
+    </div>
+    <div class="sureler" role="group" aria-label="Haritada teslimat süresine göre göster">{buttons}</div>
+  </div>
+</section>
+<script src="/harita.js?v={asset_version('harita.js')}" defer></script>
+"""
+
+
 def build_provinces():
     zone_list = sorted(ZONES.items(),
                        key=lambda z: sum(p["km"] for p in PROVINCES if p["zone"] == z[0]) / len(z[1]))
     crumbs, crumb_schema = breadcrumbs([("Ana Sayfa", "/"), ("Sevkiyat İlleri", None)])
-    legend = "".join(
-        f'<span class="legend legend-{k}">{escape(t)}</span>' for k, t in
-        [("merkez", "Aynı gün"), ("yakin", "Ertesi iş günü"), ("orta", "1–2 iş günü"), ("uzak", "2–3 iş günü")])
     body = f"""{crumbs}
 <section class="page-head wrap">
   <h1>81 İle Toptan Madeni Yağ ve Yedek Parça Sevkiyatı</h1>
   <p class="lead">Tüm siparişler Ankara Ostim deposundan çıkar. Ankara'ya yakın illere ertesi iş günü, en uzak illere en geç 2–3 iş günü içinde teslimat hedefliyoruz. İller sevkiyat bölgelerine göre, Ankara'ya yakınlık sırasıyla listelenmiştir.</p>
-  <div class="legends">{legend}</div>
+</section>
+{province_map_html()}<section class="wrap harita-ara">
   <input class="search" type="search" placeholder="İl ara… (ör. Karabük)" data-filter aria-label="İl ara">
 </section>
 """
@@ -1151,11 +1183,12 @@ def build_meta():
         f"# LLMs.txt: {SITE['domain']}/llms.txt\n"
     ))
     write("_headers", "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n\n"
-          "/style.css\n  Cache-Control: public, max-age=86400\n/app.js\n  Cache-Control: public, max-age=86400\n\n"
+          "/style.css\n  Cache-Control: public, max-age=86400\n/app.js\n  Cache-Control: public, max-age=86400\n"
+          "/harita.js\n  Cache-Control: public, max-age=86400\n/harita-3d.js\n  Cache-Control: public, max-age=86400\n\n"
           "/llms.txt\n  Content-Type: text/plain; charset=utf-8\n\n"
           "/robots.txt\n  Content-Type: text/plain; charset=utf-8\n\n"
           "/3b9f5194613b4f6792a999935834a621.txt\n  Content-Type: text/plain; charset=utf-8\n")
-    for f in ("style.css", "app.js", "favicon.svg", "logo.svg", "logo.png", "favicon.ico", "favicon-192.png", "apple-touch-icon.png", "llms.txt", "3b9f5194613b4f6792a999935834a621.txt"):
+    for f in ("style.css", "app.js", "harita.js", "harita-3d.js", "favicon.svg", "logo.svg", "logo.png", "favicon.ico", "favicon-192.png", "apple-touch-icon.png", "llms.txt", "3b9f5194613b4f6792a999935834a621.txt"):
         src = os.path.join(ROOT, f)
         if os.path.exists(src):
             shutil.copy(src, os.path.join(OUT, f))
