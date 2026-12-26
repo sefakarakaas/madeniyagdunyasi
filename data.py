@@ -8,9 +8,9 @@ SITE = {
     "phone": "0501 542 14 22",
     "phone_tel": "+905015421422",
     "whatsapp": "905015421422",
-    "address": "Çamlıca, 147. Sk, 06100 Yenimahalle / Ankara",
-    "street_address": "Çamlıca, 147. Sk",
-    "maps": "https://www.google.com/maps/search/?api=1&query=39.9582091,32.7738818",
+    "address": "Ostim, 1229. Sokak No: 7, Yenimahalle / Ankara",
+    "street_address": "Ostim, 1229. Sokak No: 7",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Ostim%2C%201229.%20Sokak%20No%3A%207%2C%20Yenimahalle%2C%20Ankara",
     "hours": "Pazartesi–Cumartesi 08:30–19:00",
 }
 
@@ -592,7 +592,7 @@ BLOG_POSTS = [
                 "id": "sevkiyat-modelleri",
                 "heading": "1. Sipariş Tonajına Göre 3 Temel Sevkiyat Modeli",
                 "paragraphs": [
-                    "Petromia Madeni Yağ A.Ş. merkez deposu (Çamlıca, 147. Sk, 06100 Yenimahalle / Ankara), şehirlerarası nakliye ambarlarına ve ana otoyol bağlantılarına dakikalar mesafededir. Siparişinizin ağırlığına ve aciliyetine göre en düşük birim navlun maliyetini şu 3 modelle kurguluyoruz:"
+                    "Petromia Madeni Yağ A.Ş. merkez deposu (Ostim, 1229. Sokak No: 7, Yenimahalle / Ankara), şehirlerarası nakliye ambarlarına ve ana otoyol bağlantılarına dakikalar mesafededir. Siparişinizin ağırlığına ve aciliyetine göre en düşük birim navlun maliyetini şu 3 modelle kurguluyoruz:"
                 ],
                 "table": {
                     "headers": ["Sevkiyat Yöntemi", "İdeal Sipariş Hacmi", "Teslimat Süresi (Ankara Çıkışlı)", "Lojistik Avantajı"],
