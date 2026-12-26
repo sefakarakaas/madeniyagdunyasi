@@ -200,7 +200,6 @@ def layout(path, title, description, body, schema=None, active="", chat_topic=""
         "url": SITE["domain"] + "/",
         "logo": {"@type": "ImageObject", "url": SITE["domain"] + "/logo.png", "width": 1320, "height": 760},
         "telephone": SITE["phone_tel"],
-        "email": SITE["email"],
         "address": postal_address,
         "areaServed": "TR",
         "naics": "424720",
@@ -209,7 +208,6 @@ def layout(path, title, description, body, schema=None, active="", chat_topic=""
             {
                 "@type": "ContactPoint",
                 "telephone": SITE["phone_tel"],
-                "email": SITE["sales_email"],
                 "contactType": "sales",
                 "areaServed": "TR",
                 "availableLanguage": ["tr"],
@@ -217,7 +215,6 @@ def layout(path, title, description, body, schema=None, active="", chat_topic=""
             {
                 "@type": "ContactPoint",
                 "telephone": SITE["phone_tel"],
-                "email": SITE["email"],
                 "contactType": "customer service",
                 "areaServed": "TR",
                 "availableLanguage": ["tr"],
@@ -240,7 +237,6 @@ def layout(path, title, description, body, schema=None, active="", chat_topic=""
         "brand": [{"@type": "Brand", "name": b} for b in BRANDS],
         "url": SITE["domain"] + "/",
         "telephone": SITE["phone_tel"],
-        "email": SITE["email"],
         "priceRange": "₺₺₺",
         "currenciesAccepted": "TRY",
         "paymentAccepted": "Ticari Fatura, Havale, EFT, Kurumsal Kredi Kartı, Nakit",
@@ -296,7 +292,6 @@ def layout(path, title, description, body, schema=None, active="", chat_topic=""
   <div class="wrap topbar-in">
     <span>📍 {SITE['address']} · <b>{SITE['company']}</b> · 81 İle Sevkiyat</span>
     <span class="topbar-links">
-      <a href="mailto:{SITE['email']}">✉️ {SITE['email']}</a>
       <a href="tel:{SITE['phone_tel']}">📞 {SITE['phone']}</a>
       <a href="{wa_link('Merhaba, toptan madeni yağ / yedek parça için bilgi almak istiyorum.')}" target="_blank" rel="noopener">💬 WhatsApp</a>
     </span>
@@ -342,8 +337,6 @@ def layout(path, title, description, body, schema=None, active="", chat_topic=""
       <p>📍 {SITE['address']}</p>
       <p>📞 <a href="tel:{SITE['phone_tel']}">{SITE['phone']}</a></p>
       <p>💬 <a href="{wa_link('Merhaba, toptan teklif almak istiyorum.')}" target="_blank" rel="noopener">WhatsApp: {SITE['phone']}</a></p>
-      <p>✉️ <a href="mailto:{SITE['email']}">{SITE['email']}</a></p>
-      <p>✉️ <a href="mailto:{SITE['sales_email']}">{SITE['sales_email']}</a></p>
       <p>🕗 {SITE['hours']}</p>
       <a href="{SITE['maps']}" target="_blank" rel="noopener">Yol tarifi al →</a>
     </div>
@@ -976,7 +969,6 @@ def build_contact():
     <p>📍 <b>Adres (Merkez &amp; Lojistik Depo)</b><br>{SITE['address']}</p>
     <p>📞 <b>Telefon &amp; WhatsApp</b><br><a href="tel:{SITE['phone_tel']}">{SITE['phone']}</a> (<a href="tel:{SITE['phone_tel']}">{SITE['phone_tel']}</a>)</p>
     <p>💬 <b>WhatsApp Toptan Satış Hattı</b><br><a href="{wa_link('Merhaba, toptan madeni yağ tedariki hakkında bilgi almak istiyorum.')}" target="_blank" rel="noopener">{SITE['phone']}</a></p>
-    <p>✉️ <b>Kurumsal E-Posta</b><br><a href="mailto:{SITE['email']}">{SITE['email']}</a><br><a href="mailto:{SITE['sales_email']}">{SITE['sales_email']}</a></p>
     <p>🕗 <b>Çalışma Saatleri</b><br>{SITE['hours']}</p>
     <a class="btn" href="{SITE['maps']}" target="_blank" rel="noopener">📍 Yol Tarifi Al</a>
   </div>
@@ -994,7 +986,7 @@ def build_contact():
 """
     write("iletisim/index.html", layout(
         "iletisim/index.html", f"İletişim | {SITE['company']} – Ostim OSB / Ankara",
-        f"{SITE['company']} iletişim: {SITE['address']}. Telefon ve WhatsApp: {SITE['phone']} ({SITE['phone_tel']}). E-posta: {SITE['email']}.",
+        f"{SITE['company']} iletişim: {SITE['address']}. Telefon ve WhatsApp: {SITE['phone']} ({SITE['phone_tel']}).",
         body, schema=crumb_schema, active="iletisim"))
 
 

@@ -8,8 +8,6 @@ SITE = {
     "phone": "0501 542 14 22",
     "phone_tel": "+905015421422",
     "whatsapp": "905015421422",
-    "email": "info@madeniyagdunyasi.com.tr",
-    "sales_email": "satis@madeniyagdunyasi.com.tr",
     "address": "Çamlıca, 147. Sk, 06100 Yenimahalle / Ankara",
     "street_address": "Çamlıca, 147. Sk",
     "maps": "https://www.google.com/maps/search/?api=1&query=39.9582091,32.7738818",

@@ -12,7 +12,6 @@
 - **Platform / Marka Adı:** Madeni Yağ Dünyası (`madeniyagdunyasi.com.tr`)
 - **Merkez Ofis ve Lojistik Depo Adresi:** Çamlıca, 147. Sk, 06100 Yenimahalle / Ankara, Türkiye
 - **Telefon & WhatsApp (Toptan Satış Hattı):** 0501 542 14 22 (`+905015421422`)
-- **Kurumsal E-Posta:** `info@madeniyagdunyasi.com.tr` | `satis@madeniyagdunyasi.com.tr`
 - **Web Sitesi:** https://madeniyagdunyasi.com.tr/
 - **Hizmet Bölgesi (`areaServed`):** TR — Türkiye Geneli 81 İl (Şantiye, OSB, Fabrika ve Filo Teslimatı)
 - **Çalışma Saatleri:** Pazartesi – Cumartesi 08:30 – 19:00
