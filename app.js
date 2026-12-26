@@ -183,8 +183,6 @@
       input = $("[data-chat-input]", chat),
       optsBox = $("[data-chat-options]", chat),
       form = $("[data-chat-form]", chat),
-      root = document.documentElement,
-      wide = window.matchMedia("(min-width: 1100px)"),
       topic = document.body.getAttribute("data-chat-topic"),
       city = document.body.getAttribute("data-chat-city"),
       touched = false;
@@ -230,18 +228,15 @@
       if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); form.requestSubmit ? form.requestSubmit() : form.dispatchEvent(new Event("submit")); }
     });
 
-    function dock() { root.classList.toggle("chat-docked", !panel.hidden && wide.matches); }
     function open() {
       touched = true;
       panel.hidden = false; teaser.hidden = true; badge.hidden = true;
       fab.setAttribute("aria-expanded", "true"); fab.classList.add("is-open");
-      dock();
     }
     function close() {
       touched = true;
       panel.hidden = true;
       fab.setAttribute("aria-expanded", "false"); fab.classList.remove("is-open");
-      dock();
     }
     fab.addEventListener("click", function () { panel.hidden ? open() : close(); });
     $("[data-chat-close]", chat).addEventListener("click", close);
@@ -250,7 +245,6 @@
       open();
     });
     document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !panel.hidden) close(); });
-    if (wide.addEventListener) wide.addEventListener("change", dock);
 
     form.addEventListener("submit", function (e) {
       e.preventDefault();
@@ -261,19 +255,16 @@
       openWA(msg);
     });
 
-    // Sayfada 10 saniyeden uzun kalınca: geniş ekranda panel yana yerleşir (yazıların üstüne binmez),
-    // dar ekranda yalnızca küçük bir karşılama balonu gösterilir.
+    // Sayfada 10 saniyeden uzun kalınca yalnızca küçük bir karşılama balonu gösterilir;
+    // panel ancak ziyaretçi tıklayınca açılır ve sayfa düzenini kaydırmaz.
     setTimeout(function () {
       if (touched || !panel.hidden) return;
       var msg = city ? city + " iline sevkiyat hakkında bilgi almak ister misiniz?"
         : topic ? "Ürünlerimiz hakkında bilgi almak ister misiniz?"
         : "Merhaba 👋 Size nasıl yardımcı olabiliriz?";
       $("[data-chat-teaser-text]", chat).textContent = msg;
-      if (wide.matches) { open(); touched = false; }
-      else {
-        teaser.hidden = false; badge.hidden = false;
-        setTimeout(function () { teaser.hidden = true; }, 6000);
-      }
+      teaser.hidden = false; badge.hidden = false;
+      setTimeout(function () { teaser.hidden = true; }, 6000);
     }, AUTO_OPEN_MS);
   }
 
